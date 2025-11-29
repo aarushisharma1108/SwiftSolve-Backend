@@ -15,7 +15,10 @@ const app = express();
 // 🧠 move CORS to the very top before anything else
 app.use(
   cors({
-    origin: "http://localhost:5173,https://swiftsolve-frontend.onrender.com", // your frontend port
+    origin: [
+      "http://localhost:5173",
+      "https://swiftsolve-frontend.onrender.com",
+    ],
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
     credentials: true,
   })
